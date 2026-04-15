@@ -1,0 +1,13 @@
+{
+  "name": "mongoose-nodejs-mongodb",
+  "version": "1.0.0",
+  "description": "Mongoose NodeJS MongoDB project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongoose": "^6.0.0",
+    "dotenv": "^10.0.0"
+  }
+}
